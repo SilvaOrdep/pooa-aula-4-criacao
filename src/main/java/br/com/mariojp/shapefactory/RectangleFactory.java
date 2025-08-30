@@ -6,7 +6,7 @@ import java.awt.geom.Rectangle2D;
 public class RectangleFactory implements ShapeFactory {
 
     @Override
-    public Shape createShape(Double x, Double y, Double width, Double height) {
+    public Shape createShape(double x, double y, double width, double height) {
         return new Rectangle2D.Double(x, y, width, height);
     }
 

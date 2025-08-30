@@ -4,6 +4,6 @@ import java.awt.*;
 
 public interface ShapeFactory {
 
-        Shape createShape(Double x, Double y, Double width, Double height);
+        Shape createShape(double x, double y, double width, double height);
 
 }
